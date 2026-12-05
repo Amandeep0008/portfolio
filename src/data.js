@@ -66,9 +66,24 @@ export const projects = [
 ];
 
 export const skills = [
-  { group: "Frontend", items: ["React", "JavaScript (ES6+)", "HTML and CSS", "Responsive design"] },
-  { group: "Backend", items: ["Node.js", "Express", "REST APIs", "JWT authentication"] },
-  { group: "Database and tools", items: ["MongoDB", "Git and GitHub", "Vercel and Render"] },
+  {
+    group: "Frontend",
+    items: ["React", "JavaScript (ES6+)", "HTML and CSS", "Responsive design"],
+  },
+  {
+    group: "Backend",
+    items: [
+      "Node.js",
+      "Express",
+      "REST APIs",
+      "JWT authentication",
+      "WebSockets",
+    ],
+  },
+  {
+    group: "Database and tools",
+    items: ["MongoDB", "Git and GitHub", "Vercel and Render"],
+  },
 ];
 
 // Optional: save a photo in public/ (for example public/me.jpg) and set it here as "/me.jpg".
