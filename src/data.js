@@ -41,7 +41,7 @@ export const projects = [
   {
     id: "chatorbit",
     title: "ChatOrbit",
-    category: "Full Stack",
+    category: "Full-stack",
     screenshot: null,
     description:
       "A real-time chat app with chat groups, live typing indicators, an online users list and saved message history.",
