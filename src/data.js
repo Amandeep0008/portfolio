@@ -39,17 +39,17 @@ export const projects = [
       "Keeping each user's applications private with JWT auth middleware and bcrypt, and calculating stage-wise dashboard stats directly in MongoDB so the frontend doesn't have to do the heavy lifting.",
   },
   {
-    id: "cinebook",
-    title: "CineBook",
-    category: "Frontend",
+    id: "chatorbit",
+    title: "ChatOrbit",
+    category: "Full Stack",
     screenshot: null,
     description:
-      "Browse movies and book seats in a movie ticket booking web app.",
-    stack: ["HTML", "CSS", "JavaScript"],
-    live: "https://cinebook-booking-engine.vercel.app",
-    repo: "https://github.com/Amandeep0008/cinebook-booking-engine",
+      "A real-time chat app with chat groups, live typing indicators, an online users list and saved message history.",
+    stack: ["React", "Node.js", "Express", "MongoDB", "Socket.io", "JWT"],
+    live: "https://orbit-chat-project.vercel.app",
+    repo: "https://github.com/Amandeep0008/chatorbit",
     learned:
-      "Managing seat availability and tiered ticket prices in a 2D array without state bugs, validating card details at checkout, and keeping booked seats synced across page reloads with localStorage.",
+      "How WebSockets differ from REST, using Socket.io rooms to keep conversations separate, protecting the socket connection with a JWT in the handshake, and fixing a production-only bug where file names are case-sensitive on Linux but not on Windows.",
   },
   {
     id: "weathernow",
